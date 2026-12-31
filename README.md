@@ -57,4 +57,4 @@ Set `CURSOR_EXTENDED_MODE=1` for the same unofficial account endpoints [Cursor f
 
 ## License
 
-[MIT](LICENSE) © 2026 Bennett Buhner
+[MIT](LICENSE) © 2027 Bennett Buhner
